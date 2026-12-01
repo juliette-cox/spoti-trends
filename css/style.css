@@ -8,15 +8,6 @@ body {
 
 }
 
-nav{
-    background-color: rgba(74, 177, 62, 0.9);
-    position: sticky;
-    padding: 20px 0;
-    justify-content: center;
-    display: flex;
-    gap: 60px;
-}
-
 h1 {
     font-family: "Fira Sans", sans-serif;
     font-weight: 600;
@@ -36,6 +27,16 @@ h2 {
 }
 
 /*nav links*/
+
+nav{
+    background-color: rgba(74, 177, 62, 0.9);
+    position: sticky;
+    padding: 20px 0;
+    justify-content: center;
+    display: flex;
+    gap: 60px;
+}
+
 nav a {
     color: #020202;
     text-align: center;
@@ -43,12 +44,15 @@ nav a {
     font-size: 30px;
     font-weight: bold;
 }
+
 nav a:link{
     color: #000000;
 }
+
 nav a:visited{
     color: #000000;
 }
+
 nav a:hover{
     color: #95c8ac;
 }
