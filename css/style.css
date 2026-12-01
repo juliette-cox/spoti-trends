@@ -1,7 +1,52 @@
+header, main {
+    position: relative;
+    z-index: 1;
+}
+
 body {
-    background: #8a8585;
+    background: #c1c1c1;
+
 }
 
 nav{
     background-color: rgba(74, 177, 62, 0.9);
+    position: sticky;
+    padding: 20px 0;
+    text-align: center;
+}
+
+h1 {
+    font-family: "Fira Sans", sans-serif;
+    font-weight: 600;
+    font-size: 45px;
+    font-style: normal;
+    text-align: center;
+    padding: 15px;
+}
+
+h2 {
+    font-family: "Fira Sans", sans-serif;
+    font-weight: 600;
+    font-size: 30px;
+    font-style: normal;
+    text-align: center;
+    padding: 30px;
+}
+
+/*nav links*/
+nav a {
+    color: #020202;
+    text-align: center;
+    text-decoration: none;
+    font-size: 30px;
+    font-weight: bold;
+}
+nav a:link{
+    color: #000000;
+}
+nav a:visited{
+    color: #000000;
+}
+nav a:hover{
+    color: #95c8ac;
 }
